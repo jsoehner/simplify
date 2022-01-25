@@ -1,5 +1,7 @@
 # Simplify
 
+[![Git](https://app.soluble.cloud/api/v1/public/badges/1a7adcc3-96c9-49d5-8a94-0c77044b8c4d.svg?orgId=320408544746)](https://app.soluble.cloud/repos/details/github.com/jsoehner/simplify?orgId=320408544746)  
+
 [![Build Status](https://travis-ci.org/CalebFenton/simplify.svg?branch=master)](https://travis-ci.org/CalebFenton/simplify) [![Coverage Status](https://img.shields.io/coveralls/CalebFenton/simplify.svg)](https://coveralls.io/r/CalebFenton/simplify) [![Coverity Scan Build Status](https://img.shields.io/coverity/scan/7022.svg)](https://scan.coverity.com/projects/calebfenton-simplify)
 
 ## Generic Android Deobfuscator
